@@ -1,0 +1,62 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#4facfe;
+    transition:0.5s;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.search-box{
+    margin:20px 0;
+}
+
+input{
+    padding:10px;
+    width:60%;
+}
+
+button{
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+#weatherCard{
+    margin-top:20px;
+}
+
+#forecastContainer{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.forecast-card{
+    background:#f4f4f4;
+    padding:10px;
+    border-radius:10px;
+    width:120px;
+}
+
+.recent-btn{
+    margin:5px;
+    padding:5px 10px;
+}
