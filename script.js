@@ -1,4 +1,4 @@
-const apiKey = "e5be8770a092e0f8e9eae5b5718d6030";
+const apiKey = "API_Key"; //openweather API KEY
 
 const cityInput = document.getElementById("cityInput");
 const searchBtn = document.getElementById("searchBtn");
